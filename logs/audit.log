@@ -1,0 +1,42 @@
+[2026-07-12 19:40:33] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as employee
+[2026-07-12 19:41:37] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as employee
+[2026-07-12 19:41:43] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as employee
+[2026-07-12 19:41:53] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as employee
+[2026-07-12 19:42:43] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as employee
+[2026-07-12 19:44:59] [IP: ::1] [User: Administrator (Admin)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
+[2026-07-12 19:46:01] [IP: ::1] [User: Administrator (Admin)] Action: Delete Customer | Details: Deleted customer ID 4
+[2026-07-12 20:01:34] [IP: ::1] [User: Administrator (employee)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
+[2026-07-12 20:01:52] [IP: ::1] [User: Administrator (Admin)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
+[2026-07-12 20:06:41] [IP: ::1] [User: Administrator (Admin)] Action: Add Vehicle | Details: Added vehicle Honda civic (ict-le-55)
+[2026-07-12 20:08:03] [IP: ::1] [User: Administrator (Admin)] Action: Customer Registered | Details: Added customer Malik Usman (malikusman000044@gmail.com)
+[2026-07-12 20:46:00] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as customer
+[2026-07-12 20:46:14] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malikusman000044@gmail.com as customer
+[2026-07-12 20:46:53] [IP: ::1] [User: Administrator (Admin)] Action: Customer Updated | Details: Updated customer ID 4
+[2026-07-12 20:46:59] [IP: ::1] [User: Administrator (Admin)] Action: Delete Customer | Details: Deleted customer ID 4
+[2026-07-12 20:47:16] [IP: ::1] [User: Administrator (Admin)] Action: Customer Registered | Details: Added customer Malik Usman (malikusman000044@gmail.com)
+[2026-07-12 20:47:16] [IP: ::1] [User: Administrator (Admin)] Action: Delete Customer | Details: Deleted customer ID 4
+[2026-07-12 20:47:27] [IP: ::1] [User: Malik Usman (Customer)] Action: Login Successful | Details: Customer logged in: malikusman000044@gmail.com
+[2026-07-12 21:12:42] [IP: ::1] [User: Malik Usman (Customer)] Action: Logout | Details: User logged out
+[2026-07-12 21:13:14] [IP: ::1] [User: Administrator (Admin)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
+[2026-07-13 13:11:45] [IP: ::1] [User: Administrator (Admin)] Action: Return Vehicle | Details: Processed return for Booking ID 5
+[2026-07-16 07:32:16] [IP: ::1] [User: Administrator (Admin)] Action: Logout | Details: User logged out
+[2026-07-16 07:33:08] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as employee
+[2026-07-16 07:39:26] [IP: ::1] [User: Administrator (Admin)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
+[2026-07-16 07:40:16] [IP: ::1] [User: Administrator (Admin)] Action: Logout | Details: User logged out
+[2026-07-16 07:41:24] [IP: ::1] [User: Ali Khan (Customer)] Action: Login Successful | Details: Customer logged in: ali.khan@gmail.com
+[2026-07-16 07:42:21] [IP: ::1] [User: Ali Khan (Customer)] Action: Logout | Details: User logged out
+[2026-07-16 07:42:52] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as customer
+[2026-07-16 07:42:58] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as customer
+[2026-07-16 07:43:07] [IP: ::1] [User: Administrator (Admin)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
+[2026-07-16 07:44:55] [IP: ::1] [User: Administrator (Admin)] Action: Logout | Details: User logged out
+[2026-07-16 07:45:57] [IP: ::1] [User: Administrator (Admin)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
+[2026-07-16 07:47:03] [IP: ::1] [User: Administrator (Admin)] Action: Logout | Details: User logged out
+[2026-07-16 07:47:43] [IP: ::1] [User: Ali Khan (Customer)] Action: Login Successful | Details: Customer logged in: ali.khan@gmail.com
+[2026-07-16 07:50:33] [IP: ::1] [User: Ali Khan (Customer)] Action: Logout | Details: User logged out
+[2026-07-16 07:50:57] [IP: ::1] [User: Ali Khan (Customer)] Action: Login Successful | Details: Customer logged in: ali.khan@gmail.com
+[2026-07-16 07:51:27] [IP: ::1] [User: Ali Khan (Customer)] Action: Cancel Booking | Details: Cancelled booking ID 7
+[2026-07-16 07:51:59] [IP: ::1] [User: Ali Khan (Customer)] Action: Logout | Details: User logged out
+[2026-07-16 07:52:05] [IP: ::1] [User: Administrator (Admin)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
+[2026-07-23 07:20:49] [IP: ::1] [User: System/Visitor (Guest)] Action: Login Failure | Details: Failed attempt for email: malik@gmail.com as employee
+[2026-07-23 07:21:01] [IP: ::1] [User: Administrator (Admin)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
+[2026-08-19 20:43:22] [IP: ::1] [User: Administrator (Admin)] Action: Login Successful | Details: Employee logged in: malik@gmail.com
